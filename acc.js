@@ -8,9 +8,12 @@ let A=null,GUEST=LS('accg')==='1';try{A=JSON.parse(LS('acc')||'null')}catch(e){}
 const keep=()=>LS('acc',A?JSON.stringify(A):null);
 let ready=false,busy=false,again=false,tm=0,last=0,state='',lastOk=0,gen=0;
 const wasDirty=!!(A&&A.d);
-const norm=s=>s.normalize('NFC').trim().replace(/\s+/g,' ');
-const idOf=s=>norm(s).toLocaleLowerCase('vi');
-const okName=s=>/^[\p{L}\p{M}\p{N}_ .-]{3,18}$/u.test(s)&&/[\p{L}\p{N}]/u.test(s)&&!/^__.*__$/.test(s);
+const norm=s=>s.trim(),RULE='Tên tài khoản dài 3 đến 12 ký tự, chỉ gồm chữ không dấu và số, viết liền nhau.';
+const idOf=s=>norm(s).toLowerCase();
+const okName=s=>/^[A-Za-z0-9]{3,12}$/.test(s);
+// gợi ý tên hợp lệ từ chữ vừa gõ: bỏ dấu, bỏ khoảng trắng và ký tự lạ
+const hint=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').replace(/[^A-Za-z0-9]/g,'').slice(0,12);
+const why=s=>{if(okName(s))return'';const h=hint(s);return RULE+(h!==s&&okName(h)?' Ví dụ: '+h:'')};
 const url=(id,q)=>BASE+encodeURIComponent(id)+'?key='+encodeURIComponent(C.key)+(q||'');
 async function call(u,o){
   const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);
@@ -62,10 +65,10 @@ function enter(id,n,r,o){gen++;clearTimeout(tm);tm=0;busy=again=false;GUEST=fals
   if(o){use(o);ready=true;lastOk=Date.now();keep();toast2('Chào mừng trở lại, '+n)}}
 function gate(back){
   const x=box('Đăng nhập'),f=El('div',''),lb=El('label','','Tên tài khoản'),ip=El('input',''),er=El('div','er');er.setAttribute('role','alert');
-  ip.id='accn';lb.htmlFor='accn';ip.maxLength=18;ip.spellcheck=false;ip.autocomplete='username';ip.setAttribute('autocapitalize','off');ip.onkeyup=e=>e.stopPropagation();ip.onkeydown=e=>{e.stopPropagation();if(e.key=='Enter')go.click()};
-  f.append(lb,ip,er);x.m.append(El('p','','Gõ đúng tên tài khoản là vào lại căn cứ của bạn, trên máy nào cũng được. Chưa có thì gõ tên muốn đặt.'),f,El('p','dm','Tài khoản chưa có mật khẩu: ai biết tên cũng vào được. Hãy chọn tên khó đoán.'));
+  ip.id='accn';lb.htmlFor='accn';ip.maxLength=24;ip.oninput=()=>{const v=norm(ip.value);er.textContent=/[^A-Za-z0-9]/.test(v)||v.length>12?why(v):''};ip.spellcheck=false;ip.autocomplete='username';ip.setAttribute('autocapitalize','off');ip.onkeyup=e=>e.stopPropagation();ip.onkeydown=e=>{e.stopPropagation();if(e.key=='Enter')go.click()};
+  f.append(lb,ip,er);x.m.append(El('p','','Gõ đúng tên tài khoản là vào lại căn cứ của bạn, trên máy nào cũng được. Chưa có thì gõ tên muốn đặt: 3 đến 12 ký tự, chữ không dấu và số, viết liền.'),f,El('p','dm','Tài khoản chưa có mật khẩu: ai biết tên cũng vào được. Hãy chọn tên khó đoán.'));
   const go=x.b('Vào chơi',async()=>{
-    const n=norm(ip.value),id=idOf(n);if(!okName(n)){er.textContent='Tên dài 3 đến 18 ký tự, gồm chữ, số, dấu cách, dấu chấm, gạch ngang hoặc gạch dưới.';ip.focus();return}
+    const n=norm(ip.value),id=idOf(n);if(!okName(n)){er.textContent=why(n);ip.focus();return}
     er.textContent='';go.disabled=true;go.textContent='Đang tìm';const r=await read(id);go.disabled=false;go.textContent='Vào chơi';
     if(!r.ok){er.textContent=r.s==429?'Máy chủ đang quá tải. Thử lại sau ít phút.':r.s==0?'Không có mạng hoặc máy chủ không trả lời. Bạn vẫn có thể chơi không cần tài khoản.':'Máy chủ từ chối yêu cầu (mã '+r.s+'). Báo cho chủ game giúp nhé.';return}
     if(r.has){const o=parse(r.j);if(!o){er.textContent='Hồ sơ của tài khoản này bị hỏng, chưa mở được.';return}
