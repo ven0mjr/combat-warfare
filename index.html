@@ -5333,4 +5333,6 @@ camera.position.set(cx,Math.max(c.y+c.d*Math.cos(c.pol),G(cx,cz)+3),cz);camera.l
 if(!uPause){try{ambUpd(Math.min(dt,.1),t)}catch(e){}}if(!uPause)for(const e of emit)flameAt(e.x,e.y,e.z,dt,.75);
 if(window.flag)window.flag.rotation.y=Math.sin(t*3)*.25;
 GAME(dt,t);nd.style.transform=`rotate(${c.az}rad)`;updFade();updMk();if(HOMEON&&(hTab=='d'||hTab=='b'&&bSeg!='m')&&B3&&WLD.style.display!='none')B3.frame(Math.min(dt,.05));else if(!(HOMEON&&WLD.style.display!='none'))POSTH.render()})();
-</script></body></html>
+</script><script src="acc-config.js"></script>
+<script src="acc.js"></script>
+</body></html>
