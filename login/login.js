@@ -11,7 +11,7 @@ let pc=0,done=false,err=0;const paint=()=>{$('br').firstChild.style.transform='s
 const FL=[[GAME,16.1e6],['three.min.js',6.1e5]],got=[0,0];
 async function pre(i){const [u,z]=FL[i];try{const r=await fetch(u);if(!r.ok)throw 0;const rd=r.body&&r.body.getReader?r.body.getReader():null;if(rd)for(;;){const x=await rd.read();if(x.done)break;got[i]+=x.value.length;pc=Math.min(.99,(got[0]+got[1])/(FL[0][1]+FL[1][1]));paint()}else await r.arrayBuffer()}catch(e){err=1}}
 const P=Promise.all([pre(1),pre(0)]).then(()=>{done=true;pc=1;paint()});
-for(const u of['acc.js?v=1798615943']){const l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.append(l)}
+for(const u of['acc.js?v=1798619657']){const l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.append(l)}
 // ---- tài khoản ----
 const BASE=(C.base||'https://firestore.googleapis.com')+'/v1/projects/'+C.project+'/databases/(default)/documents/players/';
 const url=(id,q)=>BASE+encodeURIComponent(id)+'?key='+encodeURIComponent(C.key)+(q||'');
