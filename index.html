@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Combat Warfare</title>
-<meta name="description" content="Game chiến thuật 3D: bạn chọn quân và ra lệnh, từng đội lính tự tìm chỗ nấp, tự đánh, tự gọi chi viện.">
-<meta property="og:title" content="Combat Warfare"><meta property="og:description" content="Game chiến thuật 3D: bạn chọn quân và ra lệnh, từng đội lính tự tìm chỗ nấp, tự đánh, tự gọi chi viện."><meta property="og:type" content="website">
+<meta name="description" content="3D tactics game: pick your units, give orders, and watch every squad find cover, fight and call in support on its own.">
+<meta property="og:title" content="Combat Warfare"><meta property="og:description" content="3D tactics game: pick your units, give orders, and watch every squad find cover, fight and call in support on its own."><meta property="og:type" content="website">
 <meta property="og:url" content="https://ven0mjr.github.io/combat-warfare/"><meta property="og:image" content="https://ven0mjr.github.io/combat-warfare/thumb.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c0b09">
 <link rel="preload" as="image" href="login/bg.jpg">
@@ -15,7 +15,7 @@
 *{box-sizing:border-box}[hidden]{display:none!important}
 html,body{margin:0;height:100%;background:#0c0b09;color:#f1ebdc;font:500 19px/1.42 BC,"Segoe UI",Roboto,Arial,sans-serif;overflow:hidden}
 #bg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;background:#0c0b09 url(login/bg.jpg) center/cover}
-#sh{position:fixed;inset:0;background:linear-gradient(90deg,rgba(9,8,6,.93) 0,rgba(9,8,6,.8) 32%,rgba(9,8,6,.36) 66%,rgba(9,8,6,.5) 100%)}
+#sh{position:fixed;inset:0;background:linear-gradient(90deg,rgba(9,8,6,.92) 0,rgba(9,8,6,.74) 30%,rgba(9,8,6,.18) 62%,rgba(9,8,6,.24) 100%)}
 main{position:fixed;inset:0;overflow:auto;display:flex;flex-direction:column;justify-content:center;padding:28px max(28px,6.2vw);padding-bottom:max(28px,env(safe-area-inset-bottom))}
 .in{width:min(430px,100%)}
 h1{font:900 clamp(58px,8.4vw,118px)/.84 BS,Impact,sans-serif;letter-spacing:.012em;margin:0 0 30px;color:#fbf6ea}
@@ -27,6 +27,7 @@ input:focus{outline:2px solid #ffb43c;outline-offset:0;border-color:transparent}
 button{font:700 21px BC,Arial,sans-serif;border-radius:3px;cursor:pointer;min-height:56px;padding:8px 20px;width:100%}
 .go{background:#ffb43c;color:#1a1204;border:0}.go:hover{background:#ffc565}.go:disabled{opacity:.6;cursor:default}
 .g2{background:none;border:0;color:#e4dcc8;min-height:48px;margin-top:6px;text-decoration:underline;text-decoration-color:rgba(228,220,200,.4);text-underline-offset:5px;font-weight:500;font-size:19px}.g2:hover{color:#fff;text-decoration-color:#fff}
+#lg{position:fixed;top:max(18px,env(safe-area-inset-top));right:max(22px,env(safe-area-inset-right));width:auto;min-height:40px;height:40px;padding:0 14px;background:rgba(9,8,6,.55);border:1px solid rgba(241,235,220,.3);color:#f1ebdc;font-size:17px}#lg:hover{border-color:#fbf6ea}
 button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 p{margin:0 0 16px;color:#d8d0bd}p.sm{font-size:17px;margin:12px 0 0;color:#b9b19e}p b{color:#fbf6ea;font-weight:700}
 .nm{font:700 34px/1.1 BC,Arial,sans-serif;color:#fbf6ea;margin:0 0 18px;overflow-wrap:anywhere}
@@ -38,17 +39,17 @@ p{margin:0 0 16px;color:#d8d0bd}p.sm{font-size:17px;margin:12px 0 0;color:#b9b19
 #br{width:min(340px,70vw);height:3px;background:rgba(241,235,220,.2);overflow:hidden}#br u{display:block;height:100%;width:100%;background:#ffb43c;transform:scaleX(0);transform-origin:0 50%;transition:transform .3s}
 @media(max-width:640px){main{justify-content:flex-end;padding:22px}#sh{background:linear-gradient(0deg,rgba(9,8,6,.96) 0,rgba(9,8,6,.86) 48%,rgba(9,8,6,.22) 100%)}h1{margin-bottom:22px}.in{width:100%}}
 @media(max-height:520px){h1{font-size:46px;margin-bottom:14px}h1 span{display:inline}main{padding-top:14px;padding-bottom:14px}input,button{min-height:46px;height:46px}.g2{min-height:40px;height:auto;margin-top:0}p.sm{margin-top:4px}}
-@media(prefers-reduced-motion:reduce){#bg{display:none}#wait i{animation:none}}
 </style></head><body>
 <video id="bg" autoplay muted loop playsinline poster="login/bg.jpg" src="login/bg.mp4" aria-hidden="true" tabindex="-1"></video><div id="sh"></div>
 <main><div class="in"><h1><span>COMBAT </span><span>WARFARE</span></h1>
 <form id="f" autocomplete="on" novalidate>
-<div id="p1"><label for="n">Tên tài khoản</label><input id="n" name="username" maxlength="24" spellcheck="false" autocomplete="username" autocapitalize="off"><div class="er" id="er" role="alert"></div>
-<button class="go" id="go" type="submit">Vào chơi</button><button class="g2" id="gs" type="button">Chơi không cần tài khoản</button>
-<p class="sm">Chưa có tài khoản thì gõ tên muốn đặt: 3 đến 12 chữ không dấu hoặc số, viết liền. Tài khoản chưa có mật khẩu, nên chọn tên khó đoán.</p></div>
-<div id="p2" hidden><p id="t2"></p><div class="er" id="er2" role="alert"></div><button class="go" id="g2" type="button">Tạo tài khoản</button><button class="g2" id="b2" type="button">Gõ lại tên</button></div>
-<div id="p3" hidden><p style="margin-bottom:2px" id="t3">Chỉ huy</p><div class="nm" id="nm"></div><button class="go" id="g3" type="button">Vào chơi</button><button class="g2" id="b3" type="button">Đổi tài khoản</button></div>
+<div id="p1"><label for="n">Account name</label><input id="n" name="username" maxlength="24" spellcheck="false" autocomplete="username" autocapitalize="off"><div class="er" id="er" role="alert"></div>
+<button class="go" id="go" type="submit">Play</button><button class="g2" id="gs" type="button">Play without an account</button>
+<p class="sm">New here? Type the name you want: 3 to 12 letters or digits, no spaces. Accounts have no password yet, so pick a name that is hard to guess.</p></div>
+<div id="p2" hidden><p id="t2"></p><div class="er" id="er2" role="alert"></div><button class="go" id="g2" type="button">Create account</button><button class="g2" id="b2" type="button">Change name</button></div>
+<div id="p3" hidden><p style="margin-bottom:2px" id="t3">Commander</p><div class="nm" id="nm"></div><button class="go" id="g3" type="button">Play</button><button class="g2" id="b3" type="button">Switch account</button></div>
 </form></div></main>
-<div id="wait" hidden role="status"><div>Đang tới doanh trại<i>.</i><i>.</i><i>.</i></div><div id="br"><u></u></div></div>
-<script src="acc-config.js"></script><script src="login/login.js?v=1798591330"></script>
+<button id="lg" type="button"></button>
+<div id="wait" hidden role="status"><div><span id="wt">Heading to camp</span><i>.</i><i>.</i><i>.</i></div><div id="br"><u></u></div></div>
+<script src="acc-config.js"></script><script src="login/login.js?v=1798598673"></script>
 </body></html>
