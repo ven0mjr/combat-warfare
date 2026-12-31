@@ -19,7 +19,7 @@
 ['Lệnh Vào nhà gần đổi thành Vào chỗ nấp vững nhất, chọn cả nhà lẫn hào.','The Enter nearest house order is now Take the best cover nearby, and picks trenches as well as houses.'],
 ['Mức đồ họa cao nhất nhẹ hơn khi chơi ở 60 khung hình.','The highest graphics setting is lighter at 60 frames per second.']]],
 [['Sửa lỗi','Fixes'],[
-['Đạn bay đúng tâm ngắm khi ngắm bắn.','Shots now land where the sight points.'],
+['Đạn bay đúng tâm ngắm khi ngắm bắn. Trước đây đạn xuất phát từ góc nhìn chỉ huy trên cao nên bắn không trúng ai.','Shots now land where the sight points. They used to start from the commander view high above, so nothing was ever hit.'],
 ['Đi được lên các tấm ván, mái che bắc qua hào.','You can walk on the covers and planks laid across trenches.'],
 ['Hạ drone bằng phím C, không còn mở nhầm hộp thoại của trình duyệt.','Lower the drone with C, which no longer opens a browser dialog.']]]]},
 {v:47,t:['Dưới nòng súng','Down the Barrel'],g:[
