@@ -1,5 +1,27 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:48,t:['Sương mù chiến trường','Fog of War'],g:[
+[['Mới','New'],[
+['Trận nào cũng có sương mù thông tin: quân địch chỉ hiện khi có người, xe hoặc drone nhìn thấy. Chỗ nghi có địch được đánh dấu hỏi.','Every battle now has fog of war: enemies only show while a soldier, vehicle or drone can see them. Suspected positions carry a question mark.'],
+['Trinh sát trước trận: Radar, công nghệ Ảnh vệ tinh, tổ trinh sát và mục mới trong kế hoạch tác chiến quyết định bạn biết trước bao nhiêu phần đội hình địch.','Pre-battle scouting: Radar, the Satellite images tech, recon teams and a new battle plan option decide how much of the enemy you know before it starts.'],
+['Từng người trong tổ trinh sát tự thả drone từ đầu trận. Drone nổ hoặc rơi thì 20 giây sau mới thả được chiếc khác. Bạn cũng có thể nhận lái một chiếc đang bay.','Every member of a recon team launches drones on their own from the first minute. After losing one, the next is ready in 20 seconds. You can also take over a drone already in the air.'],
+['Mỏ có đơn vị tinh nhuệ trấn giữ: khó hơn hẳn, tài nguyên gấp 2,6 lần và thêm thẻ bộ phận.','Mines held by elite units: far harder, with 2.6 times the resources and extra part cards.'],
+['Bản đồ trong góc nhìn thứ nhất: bấm M. Bảng nút điều khiển: bấm H.','Map in first person: press M. Controls: press H.'],
+['Cài đặt có mục Xem thử toàn bộ bản đồ: bay nhìn hoặc đi bộ, thấy chỗ sai thì ghi lại.','Settings now let you look around every map, from above or on foot, and mark anything that looks wrong.'],
+['Màn đăng nhập cho chọn nhạc riêng từ máy bạn.','The login screen can play a music file from your own device.']]],
+[['Cải thiện','Improvements'],[
+['Hào che chắn thật: đạn bắn thẳng từ ngoài không chạm được người ngồi trong hào. Muốn đánh bật phải dùng lựu đạn, pháo, drone hoặc nhảy xuống hào.','Trenches give real cover: direct fire from outside cannot reach troops down in one. Use grenades, artillery and drones, or jump in after them.'],
+['Khói chặn tầm nhìn. Địch mất dấu bạn hoặc chỉ bắn bừa vào khói.','Smoke blocks sight. Enemies lose you, or fire blindly into it.'],
+['Bộ binh sống lâu hơn trước súng thường, tự nhảy xuống hào khi bị bắn, và phải mất một lúc mới phát hiện ra đối phương.','Infantry last longer against small arms, jump into trenches under fire, and take time to spot each other.'],
+['Địch chủ động tấn công hơn, bớt ngồi yên cố thủ.','The enemy attacks more and sits still less.'],
+['The Rebel mạnh hơn ở mọi cấp mỏ và mạnh lên theo bạn.','The Rebel are stronger at every mine and grow along with you.'],
+['Xe chạy bên ngoài hào và vượt hào theo hướng vuông góc.','Vehicles stay out of trenches and cross them head-on.'],
+['Lệnh Vào nhà gần đổi thành Vào chỗ nấp vững nhất, chọn cả nhà lẫn hào.','The Enter nearest house order is now Take the best cover nearby, and picks trenches as well as houses.'],
+['Mức đồ họa cao nhất nhẹ hơn khi chơi ở 60 khung hình.','The highest graphics setting is lighter at 60 frames per second.']]],
+[['Sửa lỗi','Fixes'],[
+['Đạn bay đúng tâm ngắm khi ngắm bắn.','Shots now land where the sight points.'],
+['Đi được lên các tấm ván, mái che bắc qua hào.','You can walk on the covers and planks laid across trenches.'],
+['Hạ drone bằng phím C, không còn mở nhầm hộp thoại của trình duyệt.','Lower the drone with C, which no longer opens a browser dialog.']]]]},
 {v:47,t:['Dưới nòng súng','Down the Barrel'],g:[
 [['Mới','New'],[
 ['Kíp xe có thể sống sót khi xe bị bắn cháy, nhảy ra và chiến đấu tiếp như lính súng trường.','Crews can survive a burning vehicle, bail out and keep fighting as riflemen.'],
