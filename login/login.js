@@ -4,6 +4,7 @@ const $=i=>document.getElementById(i),C=window.CWACC||{},GAME='game.html';
 let noLS=0;const LS=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){noLS=1;return null}};
 const VI=LS('lang')==='vi',L=(e,v)=>VI?v:e;document.documentElement.lang=VI?'vi':'en';
 if(VI)for(const [q,t] of[['label','Tên tài khoản'],['#go','Vào chơi'],['#gs','Chơi không cần tài khoản'],['#p1 .sm','Chưa có tài khoản thì gõ tên muốn đặt: 3 đến 12 chữ không dấu hoặc số, viết liền. Tài khoản chưa có mật khẩu, nên chọn tên khó đoán.'],['#g2','Tạo tài khoản'],['#b2','Gõ lại tên'],['#t3','Chỉ huy'],['#g3','Vào chơi'],['#b3','Đổi tài khoản'],['#wt','Đang tới doanh trại']])document.querySelector(q).textContent=t;
+if(window.CWN){$('vr').textContent=CWN.name(VI?'vi':'en');$('vr').onclick=()=>CWN.open(VI?'vi':'en')}else $('vr').hidden=true;
 $('lg').textContent=L('Tiếng Việt','English');$('lg').onclick=()=>{LS('lang',VI?'en':'vi');location.reload()};
 let A=null;try{A=JSON.parse(LS('acc')||'null')}catch(e){}const GUEST=LS('accg')==='1',want=/[?&]doi/.test(location.search);
 // ---- tải sẵn ----
@@ -11,7 +12,7 @@ let pc=0,done=false,err=0;const paint=()=>{$('br').firstChild.style.transform='s
 const FL=[[GAME,16.1e6],['three.min.js',6.1e5]],got=[0,0];
 async function pre(i){const [u,z]=FL[i];try{const r=await fetch(u);if(!r.ok)throw 0;const rd=r.body&&r.body.getReader?r.body.getReader():null;if(rd)for(;;){const x=await rd.read();if(x.done)break;got[i]+=x.value.length;pc=Math.min(.99,(got[0]+got[1])/(FL[0][1]+FL[1][1]));paint()}else await r.arrayBuffer()}catch(e){err=1}}
 const P=Promise.all([pre(1),pre(0)]).then(()=>{done=true;pc=1;paint()});
-for(const u of['acc.js?v=1798673136']){const l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.append(l)}
+for(const u of['acc.js?v=1798680651']){const l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.append(l)}
 // ---- tài khoản ----
 const BASE=(C.base||'https://firestore.googleapis.com')+'/v1/projects/'+C.project+'/databases/(default)/documents/players/';
 const url=(id,q)=>BASE+encodeURIComponent(id)+'?key='+encodeURIComponent(C.key)+(q||'');
