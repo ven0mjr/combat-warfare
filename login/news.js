@@ -1,5 +1,23 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:49,t:['Từng căn nhà','House by House'],g:[
+[['Mới','New'],[
+['Lính đánh nhà từng bước: áp sát hai bên cửa, đạp cửa hoặc đặt thuốc nổ, ném lựu đạn, dọn tầng dưới rồi lên cầu thang dọn tầng trên. Đội tới sau vẫn chiếm lại được.','Squads take buildings step by step: stack up by the door, kick it in or blow it, throw grenades, clear the ground floor, then the stairs. Latecomers can retake the building.'],
+['Rocket và thuốc nổ khoét thủng tường, làm choáng người bên trong và mở thêm lối vào.','Rockets and charges tear holes in walls, stun the people inside and open another way in.'],
+['Góc nhìn thứ nhất: tự đi vào nhà qua cửa, lỗ tường hoặc cửa sổ (Space). E để đạp cửa, T để gắn thuốc nổ.','First person: walk in through doors and wall holes, or climb a window (Space). E kicks a door, T places a charge.'],
+['Xe chở quân hạ cửa sau cho lính lên xuống. Gần địch thì xe tìm chỗ khuất trước khi đổ quân.','Troop carriers drop the rear ramp to load and unload. Near the enemy they look for cover first.'],
+['Cỏ dày, có hoa, rạp xuống dưới bánh xe.','Thick grass with flowers that flattens under vehicles.']]],
+[['Cải thiện','Improvements'],[
+['Mỗi người lính chạy một nhịp riêng, tay súng vững hơn, ngã theo nhiều kiểu tùy hướng trúng đạn.','Every soldier runs to their own rhythm, holds the gun steadier and falls differently depending on where they were hit.'],
+['Bánh xe quay, xích chạy, từng bánh nhún theo mặt đất. Máy bay nghiêng cánh khi đổi hướng.','Wheels turn, tracks run and each wheel follows the ground. Planes bank into turns.'],
+['Vòng chọn quân và vòng tầm bắn. Nhãn tên tránh bảng thông tin.','Selection rings and weapon range rings. Unit labels keep clear of the panels.'],
+['Nhà sập để lại đống gạch vụn và tường gãy lởm chởm, không còn những tấm to nhọn.','Collapsed houses leave real heaps of brick and jagged walls instead of big sharp slabs.'],
+['Khói cũ tan dần, xác xe mờ đi sau một lúc.','Old smoke thins out and wrecks fade away after a while.']]],
+[['Sửa lỗi','Fixes'],[
+['Hàng rào giờ chặn người, phải nhảy hoặc trèo qua.','Fences now block people; jump or climb over them.'],
+['Quân không còn nhìn và bắn xuyên vật cản.','Units no longer see or shoot through obstacles.'],
+['Cầu sập từ từ thành hai nửa, quân trên cầu trượt theo. Mặt cầu không còn bị kéo sọc.','Bridges break in two and take whoever is on them down. The striped deck texture is gone.'],
+['Hết tường vô hình trên cầu, hết lính đứng im sau khi đã chết.','No more invisible walls on bridges or dead soldiers left standing.']]]]},
 {v:48,t:['Sương mù chiến trường','Fog of War'],g:[
 [['Mới','New'],[
 ['Trận nào cũng có sương mù thông tin: quân địch chỉ hiện khi có người, xe hoặc drone nhìn thấy. Chỗ nghi có địch được đánh dấu hỏi.','Every battle now has fog of war: enemies only show while a soldier, vehicle or drone can see them. Suspected positions carry a question mark.'],

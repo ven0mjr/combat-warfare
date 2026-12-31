@@ -12,7 +12,7 @@ let pc=0,done=false,err=0;const paint=()=>{$('br').firstChild.style.transform='s
 const FL=[[GAME,16.1e6],['three.min.js',6.1e5]],got=[0,0];
 async function pre(i){const [u,z]=FL[i];try{const r=await fetch(u);if(!r.ok)throw 0;const rd=r.body&&r.body.getReader?r.body.getReader():null;if(rd)for(;;){const x=await rd.read();if(x.done)break;got[i]+=x.value.length;pc=Math.min(.99,(got[0]+got[1])/(FL[0][1]+FL[1][1]));paint()}else await r.arrayBuffer()}catch(e){err=1}}
 const P=Promise.all([pre(1),pre(0)]).then(()=>{done=true;pc=1;paint()});
-for(const u of['acc.js?v=1798703737']){const l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.append(l)}
+for(const u of['acc.js?v=1798754106']){const l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.append(l)}
 // ---- tài khoản ----
 const BASE=(C.base||'https://firestore.googleapis.com')+'/v1/projects/'+C.project+'/databases/(default)/documents/players/';
 const url=(id,q)=>BASE+encodeURIComponent(id)+'?key='+encodeURIComponent(C.key)+(q||'');
@@ -24,7 +24,7 @@ const parse=j=>{try{const o=JSON.parse(j);return o&&typeof o=='object'&&o.v?o:nu
 const local=()=>{const o=parse(LS('pf23')||'');return o&&((o.w|0)+(o.l|0)>0||Object.keys(o.base||{}).length>2||Object.keys(o.tc||{}).length>0)?o:null};
 const show=k=>{for(const i of[1,2,3])$('p'+i).hidden=i!=k};
 // ---- nhạc nền: trình duyệt chỉ cho phát sau lần bấm hoặc gõ phím đầu tiên ----
-const MU={a:null,off:0,v:0,to:0,ti:0,go(){if(MU.off||going||!MU.rdy)return;if(!MU.a){const a=MU.a=new Audio(MU.my||'login/theme.mp3?v=1798703737');a.loop=true;a.volume=0;a.preload='auto'}MU.a.play().then(()=>MU.fade(MU.lv)).catch(()=>{})},lv:.6,fade(to,ms){clearInterval(MU.ti);const a=MU.a;if(!a)return;const f=a.volume,t=Date.now(),d=ms||1800;MU.ti=setInterval(()=>{const k=Math.min(1,(Date.now()-t)/d);try{a.volume=Math.max(0,Math.min(1,f+(to-f)*k))}catch(e){}if(k>=1){clearInterval(MU.ti);if(!to)a.pause()}},40)},lab(){const b=$('mu');b.classList.toggle('off',!!MU.off);b.setAttribute('aria-pressed',MU.off?'false':'true');b.title=MU.off?L('Turn music on','Bật nhạc'):L('Turn music off','Tắt nhạc');b.setAttribute('aria-label',b.title)}};
+const MU={a:null,off:0,v:0,to:0,ti:0,go(){if(MU.off||going||!MU.rdy)return;if(!MU.a){const a=MU.a=new Audio(MU.my||'login/theme.mp3?v=1798754106');a.loop=true;a.volume=0;a.preload='auto'}MU.a.play().then(()=>MU.fade(MU.lv)).catch(()=>{})},lv:.6,fade(to,ms){clearInterval(MU.ti);const a=MU.a;if(!a)return;const f=a.volume,t=Date.now(),d=ms||1800;MU.ti=setInterval(()=>{const k=Math.min(1,(Date.now()-t)/d);try{a.volume=Math.max(0,Math.min(1,f+(to-f)*k))}catch(e){}if(k>=1){clearInterval(MU.ti);if(!to)a.pause()}},40)},lab(){const b=$('mu');b.classList.toggle('off',!!MU.off);b.setAttribute('aria-pressed',MU.off?'false':'true');b.title=MU.off?L('Turn music on','Bật nhạc'):L('Turn music off','Tắt nhạc');b.setAttribute('aria-label',b.title)}};
 try{const c=JSON.parse(LS('cfg')||'{}');MU.off=c.mu===false||c.mu===0?1:0;if(c.vmu>=0&&c.vmu<=100)MU.lv=.85*c.vmu/100}catch(e){}if(LS('mul')==='0')MU.off=1;if(LS('mul')==='1')MU.off=0;MU.lab();
 $('mu').onclick=e=>{MU.off=MU.off?0:1;LS('mul',MU.off?'0':'1');MU.lab();if(MU.off)MU.fade(0,350);else MU.go()};
 // nhạc riêng: người chơi chọn một file trên máy mình, file nằm lại trong trình duyệt này, không gửi đi đâu
