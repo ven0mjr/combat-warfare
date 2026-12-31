@@ -2,7 +2,7 @@
 (()=>{
 const $=i=>document.getElementById(i),C=window.CWACC||{},GAME='game.html';
 let noLS=0;const LS=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){noLS=1;return null}};
-const VI=LS('lang')==='vi',L=(e,v)=>VI?v:e;document.documentElement.lang=VI?'vi':'en';
+const VI=LS('lang')!=='en',L=(e,v)=>VI?v:e;document.documentElement.lang=VI?'vi':'en';
 if(VI)for(const [q,t] of[['label','Tên tài khoản'],['#go','Vào chơi'],['#gs','Chơi không cần tài khoản'],['#p1 .sm','Chưa có tài khoản thì gõ tên muốn đặt: 3 đến 12 chữ không dấu hoặc số, viết liền. Tài khoản chưa có mật khẩu, nên chọn tên khó đoán.'],['#g2','Tạo tài khoản'],['#b2','Gõ lại tên'],['#t3','Chỉ huy'],['#g3','Vào chơi'],['#b3','Đổi tài khoản'],['#wt','Đang tới doanh trại']])document.querySelector(q).textContent=t;
 if(window.CWN){$('vr').textContent=CWN.name(VI?'vi':'en');$('vr').onclick=()=>CWN.open(VI?'vi':'en')}else $('vr').hidden=true;
 $('lg').textContent=L('Tiếng Việt','English');$('lg').onclick=()=>{LS('lang',VI?'en':'vi');location.reload()};
@@ -12,7 +12,7 @@ let pc=0,done=false,err=0;const paint=()=>{$('br').firstChild.style.transform='s
 const FL=[[GAME,16.1e6],['three.min.js',6.1e5]],got=[0,0];
 async function pre(i){const [u,z]=FL[i];try{const r=await fetch(u);if(!r.ok)throw 0;const rd=r.body&&r.body.getReader?r.body.getReader():null;if(rd)for(;;){const x=await rd.read();if(x.done)break;got[i]+=x.value.length;pc=Math.min(.99,(got[0]+got[1])/(FL[0][1]+FL[1][1]));paint()}else await r.arrayBuffer()}catch(e){err=1}}
 const P=Promise.all([pre(1),pre(0)]).then(()=>{done=true;pc=1;paint()});
-for(const u of['acc.js?v=1798680651']){const l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.append(l)}
+for(const u of['acc.js?v=1798690004']){const l=document.createElement('link');l.rel='prefetch';l.href=u;document.head.append(l)}
 // ---- tài khoản ----
 const BASE=(C.base||'https://firestore.googleapis.com')+'/v1/projects/'+C.project+'/databases/(default)/documents/players/';
 const url=(id,q)=>BASE+encodeURIComponent(id)+'?key='+encodeURIComponent(C.key)+(q||'');
@@ -23,7 +23,11 @@ const net=s=>s==429?L('The server is overloaded. Try again in a few minutes.','M
 const parse=j=>{try{const o=JSON.parse(j);return o&&typeof o=='object'&&o.v?o:null}catch(e){return null}};
 const local=()=>{const o=parse(LS('pf23')||'');return o&&((o.w|0)+(o.l|0)>0||Object.keys(o.base||{}).length>2||Object.keys(o.tc||{}).length>0)?o:null};
 const show=k=>{for(const i of[1,2,3])$('p'+i).hidden=i!=k};
-let going=0;async function enter(){if(going)return;going=1;try{sessionStorage.setItem('den','1')}catch(e){}const w=$('wait');w.hidden=false;paint();requestAnimationFrame(()=>w.classList.add('on'));const t=Date.now();await Promise.race([P,new Promise(r=>setTimeout(r,90000))]);await new Promise(r=>setTimeout(r,Math.max(0,700-(Date.now()-t))));location.href=GAME+(noLS?'?tam':'')}
+// ---- nhạc nền: trình duyệt chỉ cho phát sau lần bấm hoặc gõ phím đầu tiên ----
+const MU={a:null,off:0,v:0,to:0,ti:0,go(){if(MU.off||going)return;if(!MU.a){const a=MU.a=new Audio('login/theme.mp3?v=1798690004');a.loop=true;a.volume=0;a.preload='auto'}MU.a.play().then(()=>MU.fade(MU.lv)).catch(()=>{})},lv:.6,fade(to,ms){clearInterval(MU.ti);const a=MU.a;if(!a)return;const f=a.volume,t=Date.now(),d=ms||1800;MU.ti=setInterval(()=>{const k=Math.min(1,(Date.now()-t)/d);try{a.volume=Math.max(0,Math.min(1,f+(to-f)*k))}catch(e){}if(k>=1){clearInterval(MU.ti);if(!to)a.pause()}},40)},lab(){const b=$('mu');b.classList.toggle('off',!!MU.off);b.setAttribute('aria-pressed',MU.off?'false':'true');b.title=MU.off?L('Turn music on','Bật nhạc'):L('Turn music off','Tắt nhạc');b.setAttribute('aria-label',b.title)}};
+try{const c=JSON.parse(LS('cfg')||'{}');MU.off=c.mu===false||c.mu===0?1:0;if(c.vmu>=0&&c.vmu<=100)MU.lv=.85*c.vmu/100}catch(e){}if(LS('mul')==='0')MU.off=1;if(LS('mul')==='1')MU.off=0;MU.lab();
+$('mu').onclick=e=>{MU.off=MU.off?0:1;LS('mul',MU.off?'0':'1');MU.lab();if(MU.off)MU.fade(0,350);else MU.go()};
+let going=0;async function enter(){if(going)return;going=1;MU.fade(0,900);try{sessionStorage.setItem('den','1')}catch(e){}const w=$('wait');w.hidden=false;paint();requestAnimationFrame(()=>w.classList.add('on'));const t=Date.now();await Promise.race([P,new Promise(r=>setTimeout(r,90000))]);await new Promise(r=>setTimeout(r,Math.max(0,700-(Date.now()-t))));location.href=GAME+(noLS?'?tam':'')}
 function save(id,n,u,o){LS('accg',null);LS('pf23',JSON.stringify(o));LS('acc',JSON.stringify({id,n,u:u||'',p:0,d:0}))}
 // đổi sang tài khoản khác: gửi nốt phần chưa lưu của tài khoản cũ trước
 async function flush(){if(!A||!A.d)return true;const o=parse(LS('pf23')||'');if(!o)return true;const r=await call(url(A.id,A.u?'&currentDocument.updateTime='+encodeURIComponent(A.u):''),{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({fields:{n:{stringValue:A.n},j:{stringValue:JSON.stringify(o)},ts:{integerValue:String(Math.round(o.ts||Date.now()))}}})});if(r.s!=200)return false;A.d=0;A.u=r.j&&r.j.updateTime||A.u;LS('acc',JSON.stringify(A));return true}
@@ -52,5 +56,5 @@ if(!C.project||!C.key){LS('accg','1');show(3);$('t3').hidden=true;$('b3').hidden
 else if(A){$('nm').textContent=A.n;show(3)}
 else if(GUEST&&!want){$('t3').textContent=L('Playing without an account on this device.','Đang chơi không tài khoản trên máy này.');$('nm').hidden=true;$('b3').textContent=L('Log in or create an account','Đăng nhập hoặc tạo tài khoản');$('g3').textContent=L('Continue','Chơi tiếp');show(3)}
 else ask();
-const v=$('bg');v.muted=true;const go=()=>{if(v.paused)v.play().catch(()=>{})};go();v.addEventListener('canplay',go);for(const e of['pointerdown','keydown','visibilitychange'])document.addEventListener(e,go);window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
+const v=$('bg');v.muted=true;const go=()=>{if(v.paused)v.play().catch(()=>{})};go();v.addEventListener('canplay',go);for(const e of['pointerdown','keydown','visibilitychange'])document.addEventListener(e,go);MU.go();for(const e of['pointerup','keydown','click'])document.addEventListener(e,ev=>{if(!(ev.target.closest&&ev.target.closest('#mu'))&&(!MU.a||MU.a.paused))MU.go()});document.addEventListener('visibilitychange',()=>{if(!MU.a||MU.off||going)return;if(document.hidden)MU.a.pause();else MU.go()});window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
 })();

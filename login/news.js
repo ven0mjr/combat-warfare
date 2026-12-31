@@ -1,5 +1,23 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:47,t:['Dưới nòng súng','Down the Barrel'],g:[
+[['Mới','New'],[
+['Kíp xe có thể sống sót khi xe bị bắn cháy, nhảy ra và chiến đấu tiếp như lính súng trường.','Crews can survive a burning vehicle, bail out and keep fighting as riflemen.'],
+['Drone cảm tử chỉ điểm địch cho toàn quân: địch bị đánh dấu lộ diện và trúng đạn đau hơn.','Strike drones mark targets for the whole army: marked enemies are revealed and take more damage.'],
+['Bộ binh biết vòng sang bên để bắn chéo cánh sẻ. Địch bị bắn từ hai hướng thì chỗ nấp kém tác dụng.','Infantry move out to the flank to catch the enemy in a crossfire. Cover protects far less against fire from two sides.'],
+['Đoàn tàu quân sự mới: toa mở đường, đầu máy, toa chở quân, toa phòng không và xe tăng phủ bạt.','New military train: guard car, locomotive, troop car, anti-air car and tarped tanks on flatcars.'],
+['Nhạc nền ở màn đăng nhập.','Music on the login screen.']]],
+[['Cải thiện','Improvements'],[
+['Góc nhìn thứ nhất làm lại: súng, tay, kính ngắm, động tác thay đạn và cách ngắm bắn.','First person rebuilt: weapons, hands, sights, reloads and aiming.'],
+['Chiến hào mới trên mọi bản đồ có hào: vách đất và ván gỗ, sàn lát, bao cát, mái che.','New trenches on every map that has them: earth and plank walls, duckboards, sandbags and covers.'],
+['Xe vượt hào theo hướng vuông góc và chạy phẳng khi lên xuống cầu.','Vehicles cross trenches head-on and stay level when driving on and off bridges.'],
+['Bộ binh bám sát sau xe khi tiến, xe chờ lính theo kịp.','Infantry stay tight behind advancing vehicles, and vehicles wait for them.'],
+['Lính chạy thấp người và bớt nảy.','Soldiers run lower, with less bounce.'],
+['Đường sắt có nền đá, tà vẹt, đường ngang và cột dây.','Railways now have ballast, sleepers, level crossings and telegraph lines.'],
+['Khi hai bên lâu không chạm súng, quân địch sẽ chủ động đi tìm.','If neither side finds a fight for a while, the enemy comes looking.']]],
+[['Sửa lỗi','Fixes'],[
+['Thả biệt kích dù xong, chuột không còn kẹt ở chế độ xoay camera.','After dropping paratroopers, the mouse no longer stays stuck turning the camera.'],
+['Người chơi mới thấy tiếng Việt trước, đổi sang tiếng Anh ở màn đăng nhập hoặc trong Cài đặt.','New players start in Vietnamese and can switch to English on the login screen or in Settings.']]]]},
 {v:46,t:['Vào vai người lính','Boots on the Ground'],g:[
 [['Mới','New'],[
 ['Vào vai lính súng trường ở góc nhìn thứ nhất: bấm vào một người lính, chọn Nhập vai người lính này. Súng trường, súng lục, dao, lựu đạn; chạy, nhảy, cúi, bò, trèo khỏi hào, vào nhà, lên tầng, lên mái.','Fight as a rifleman in first person: click a soldier and choose Play as this soldier. Rifle, pistol, knife and grenades; sprint, jump, crouch, crawl, climb out of trenches, enter houses, go upstairs and onto the roof.'],
