@@ -1,5 +1,14 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:53,t:['Tổng tư lệnh','Supreme Commander'],g:[
+[['Mới','New'],[
+['Ra lệnh một lần cho cả quân: bấm là chạy, hoặc kéo nút lệnh ra chiến trường để chỉ hướng. Quân tự chia thành cánh trái, trung quân, cánh phải, hỏa lực và dự bị, mỗi cánh nhận phần việc của mình.','One order for the whole army: click to run it, or drag the order button onto the field to set the direction. The army splits into left wing, center, right wing, fire support and reserve, each with its own job.'],
+['Lệnh riêng của từng đội nay bổ sung cho lệnh toàn quân. Nút "Tất cả theo lệnh tôi" đưa mọi đội về lệnh chung.','Squad orders now add to the army order instead of breaking it. "Everyone on my order" brings every squad back to the shared order.'],
+['Bản đồ tác chiến (phím M): chỉ có các cánh quân, mũi tên và tuyến địch, chỉ huy được cả trận từ đây.','Tactical map (M key): only wings, arrows and the enemy line. You can command the whole battle from it.'],
+['Cấp dưới báo về và xin quyết định. Không trả lời thì họ tự quyết theo lệnh toàn quân. Cuối trận có tổng kết số lệnh.','Officers report in and ask for decisions. With no answer, they decide by the army order. A count of orders appears at the end of the battle.'],
+['Lính giải tù binh về sau, tù binh khai ra chỗ địch đang giấu.','Soldiers escort prisoners to the rear, and prisoners reveal where the enemy is hiding.'],
+['Đạn của bộ binh có hạn: gần hết thì bắn dè, rồi ra nhặt đạn quanh đó.','Infantry ammo is limited: soldiers fire sparingly when low, then go out to scavenge.'],
+['Nhà sập để lại mảng tường vỡ, lính nấp sau được.','Collapsed houses leave broken walls that soldiers can hide behind.']]]]},
 {v:52,t:['Chiến trường thật','True Battlefield'],g:[
 [['Mới','New'],[
 ['Cả 20 bản đồ được bố trí lại: làng có lõi và đường vòng, nhà quay mặt ra phố, đường nối tới nơi, ruộng, đồi, hào đúng chỗ. Hình ảnh giữ nguyên.','All 20 maps were laid out again: villages with a core and ring roads, houses facing the street, roads that lead somewhere, fields, hills and trenches where they belong. The look stays the same.'],
