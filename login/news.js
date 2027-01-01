@@ -1,5 +1,19 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:52,t:['Chiến trường thật','True Battlefield'],g:[
+[['Mới','New'],[
+['Cả 20 bản đồ được bố trí lại: làng có lõi và đường vòng, nhà quay mặt ra phố, đường nối tới nơi, ruộng, đồi, hào đúng chỗ. Hình ảnh giữ nguyên.','All 20 maps were laid out again: villages with a core and ring roads, houses facing the street, roads that lead somewhere, fields, hills and trenches where they belong. The look stays the same.'],
+['Cầm lái xe tăng: bấm vào xe rồi chọn Cầm lái. Có kính ngắm, súng máy, kính nhiệt ban đêm.','Drive a tank: tap it and choose Drive. Gunner sight, machine gun and night thermal included.'],
+['Xe hỏng theo từng người và từng bộ phận, xem trên hình trong suốt của xe. Xe bị bỏ lại thì bộ binh hai phe có thể lên chiếm.','Vehicles break down by crew member and by part, shown on a see-through picture. Abandoned vehicles can be captured by either side.'],
+['Kíp xe tự ra nối xích, xe tăng cán bẹp xe con, các xe cùng dựng tường khói, công binh bắn dây nổ mở lối qua bãi mìn.','Crews climb out to fix tracks, tanks flatten cars, vehicles raise a smoke wall together, engineers fire line charges through minefields.'],
+['Mạng bộ đàm ở góc màn hình: bấm vào dòng chữ để bay tới chỗ đó.','Radio net in the corner of the screen: tap a line to fly there.'],
+['Thời tiết đổi giữa trận: sương dày thì trực thăng phải đáp, mưa to thì xe bánh lốp sa lầy, xe xích kéo ra.','Weather changes mid-battle: thick fog grounds helicopters, heavy rain bogs wheeled vehicles until a tracked one tows them.']]],
+[['Cải thiện','Improvements'],[
+['Lính có nhiều khuôn mặt khác nhau. Súng dựng lại theo súng thật, tay cầm súng không còn méo.','Soldiers have many different faces. Guns were rebuilt after real ones and arms no longer bend out of shape.'],
+['Lên xuống xe bọc thép như thật: mở cửa sau, bám thành cửa bước vào, xuống từng người một rồi quỳ cảnh giới.','Boarding an armored carrier looks real: the rear door opens, soldiers grip the frame to climb in, and step out one by one to kneel and cover.'],
+['Khí tài ghi tên thật, ví dụ T-72A, M1A2 Abrams, BMP-3.','Equipment now carries real names such as T-72A, M1A2 Abrams and BMP-3.'],
+['Mưa nhẹ lại. Đất ướt thành bùn, vũng nước soi bóng. Bom đạn khoét cỏ, tuyết lộ đất.','Rain is lighter. Wet ground turns to mud with reflecting puddles. Shells and bullets tear grass and snow down to bare earth.'],
+['Ra lệnh thì hiện bóng mờ chỗ quân sẽ đứng. Đội trưởng ngã thì lệnh tới chậm vài giây. Nghe tiếng bom rít là lính nằm xuống.','Orders show faint figures where troops will stand. When a squad leader falls, orders arrive a few seconds late. Soldiers drop when they hear bombs coming.']]]]},
 {v:51,t:['Bão lửa','Fire and Storm'],g:[
 [['Mới','New'],[
 ['Toàn bộ xe và máy bay có bề mặt mới: rằn ri ba màu, mép sơn tróc, vệt nước, bùn bám. Dáng xe chỉnh lại theo số đo xe thật.','Every vehicle and aircraft has a new surface: three-tone camouflage, chipped paint, water streaks and mud. Shapes were corrected to match real dimensions.'],
