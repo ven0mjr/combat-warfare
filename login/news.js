@@ -1,5 +1,17 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:51,t:['Bão lửa','Fire and Storm'],g:[
+[['Mới','New'],[
+['Toàn bộ xe và máy bay có bề mặt mới: rằn ri ba màu, mép sơn tróc, vệt nước, bùn bám. Dáng xe chỉnh lại theo số đo xe thật.','Every vehicle and aircraft has a new surface: three-tone camouflage, chipped paint, water streaks and mud. Shapes were corrected to match real dimensions.'],
+['Cháy nổ dựng từ mô phỏng dòng khí: cầu lửa cuộn lên, ngọn lửa và khói cuộn thật.','Explosions now come from a real gas simulation: rolling fireballs, living flames and billowing smoke.'],
+['Mưa xối xả, bão có sấm sét. Sét đánh gần làm sáng rực cả vùng. Map tuyết có lúc bão tuyết bay mù trời.','Downpours and thunderstorms. A close lightning strike lights up the whole area. The snow map now has blizzards that come and go.'],
+['Ngoài tầm quan sát, cảnh dịu màu đi một chút. Địch chưa bị phát hiện chỉ hiện biển đỏ dấu hỏi ở chỗ áng chừng; mất dấu thì nhớ loại quân và chỗ thấy cuối.','Ground outside your sight is slightly muted. Undetected enemies show only as a red question mark near their position; once lost, the marker remembers their type and last known spot.']]],
+[['Cải thiện','Improvements'],[
+['Tông màu mới, nắng thấp, bóng dài, bớt vàng.','New color mood with low sun and long shadows.'],
+['Tiếng mưa, gió bão, sấm, lửa cháy, xích xe, tháp pháo quay, nạp đạn pháo, bước chân trên tuyết và bùn.','Sounds for rain, storm wind, thunder, fire, tank tracks, turret drives, cannon reloading, and footsteps in snow and mud.'],
+['Xích xe nằm đúng trên mặt đất, cỏ dưới gầm xe rạp xuống.','Tank tracks sit properly on the ground and grass under vehicles is flattened.'],
+['Ảnh bề mặt lính gọn lại còn 1K, quần áo và trang bị rõ khối hơn.','Soldier textures are now a lighter 1K with deeper folds and gear.'],
+['Màn đăng nhập giữ cố định bài nhạc bạn đã gắn trên máy này.','The login screen always plays the music you set on this device.']]]]},
 {v:50,t:['Quý từng mạng lính','Every Life Counts'],g:[
 [['Mới','New'],[
 ['Lính ưu tiên chỗ nấp: ló lên bắn, thụp xuống, giơ súng bắn mù. Đạn địch phần lớn găm vào tường, bao cát. Bắn tỉa là thứ đáng sợ nhất với người đang nấp.','Soldiers fight from cover: lean up to fire, duck, hold the gun over the wall and fire blind. Most enemy bullets hit the wall or sandbags. Snipers are what people in cover fear most.'],
