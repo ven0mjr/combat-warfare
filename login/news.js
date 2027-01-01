@@ -1,5 +1,21 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:50,t:['Quý từng mạng lính','Every Life Counts'],g:[
+[['Mới','New'],[
+['Lính ưu tiên chỗ nấp: ló lên bắn, thụp xuống, giơ súng bắn mù. Đạn địch phần lớn găm vào tường, bao cát. Bắn tỉa là thứ đáng sợ nhất với người đang nấp.','Soldiers fight from cover: lean up to fire, duck, hold the gun over the wall and fire blind. Most enemy bullets hit the wall or sandbags. Snipers are what people in cover fear most.'],
+['Muốn băng qua chỗ trống hay đánh nhà thì chờ đủ người, chỉ huy hô rồi cả đội cùng chạy.','Before crossing open ground or storming a house the squad waits for everyone, the leader shouts, and all of them run together.'],
+['Phóng gần sẽ thấy lính nói chuyện: báo địch, thay đạn, kêu cứu, nhắc lại lệnh của bạn, đáp “Rõ!”.','Zoom in to read soldiers talking: calling out enemies, reloading, crying for help, repeating your orders, answering “Copy that!”.'],
+['Bến lội qua sông ở Rừng Yaruma, Song thành Arven, Ruộng bậc Namdhar; suối ở Hành lang Zarnow và Vĩ tuyến Doraek lội được cả dòng.','River fords on Yaruma Jungle, Arven and Namdhar; the streams on Zarnow and Doraek can be waded anywhere.'],
+['Vũng nước, gợn sóng, nước bắn dưới chân, sóng khi xe tăng xuống sông.','Puddles, ripples, splashes underfoot and waves when a tank enters the river.'],
+['Học thuyết Biển người và kiểu Đánh nhanh: nhiều đội cùng xung phong theo đợt.','Human Wave doctrine and Fast Attack: several squads charge together in waves.']]],
+[['Cải thiện','Improvements'],[
+['Trận đánh chậm hơn, lính ít chết vô ích hơn. Đội yếu thế lùi từng tổ, bắn che cho nhau.','Battles are slower and fewer soldiers die for nothing. Outgunned squads fall back by teams, covering each other.'],
+['Đội đang nghỉ quây vòng, mỗi người canh một hướng.','Resting squads form a circle and watch every direction.'],
+['Đánh nhà: dọn sạch tầng dưới, tập trung ở cầu thang rồi mới lên tầng.','House fights: clear the ground floor, gather at the stairs, then go up.'],
+['Xe tăng đứng yên xoay tháp pháo để bắn. Muốn đổi hướng thì xoay tại chỗ rồi mới chạy, đang chạy thì lượn vòng rộng.','Tanks stand still and turn the turret to fire. To change direction they pivot first, then drive; on the move they turn in wide arcs.'],
+['Hố bom, xác xe và bờ sông cũng là chỗ nấp.','Craters, wrecks and river banks also work as cover.'],
+['Động tác nối nhau mượt hơn, lính giật mình che đầu khi nổ gần, ngã theo hướng và lực đạn.','Smoother transitions; soldiers flinch and cover their heads near explosions and fall with the direction and force of the shot.'],
+['Nền tiếng pháo xa, tiếng vọng, tiếng lội nước.','Distant battle ambience, echoes and wading sounds.']]]]},
 {v:49,t:['Từng căn nhà','House by House'],g:[
 [['Mới','New'],[
 ['Lính đánh nhà từng bước: áp sát hai bên cửa, đạp cửa hoặc đặt thuốc nổ, ném lựu đạn, dọn tầng dưới rồi lên cầu thang dọn tầng trên. Đội tới sau vẫn chiếm lại được.','Squads take buildings step by step: stack up by the door, kick it in or blow it, throw grenades, clear the ground floor, then the stairs. Latecomers can retake the building.'],
