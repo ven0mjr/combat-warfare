@@ -1,5 +1,20 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:55,t:['Bản năng sống còn','Survival Instinct'],g:[
+[['Mới','New'],[
+['Lính có phản xạ sinh tồn: đạn sượt qua thì rụt cổ, khựng lại, nằm xuống. Lính mới có người đứng đờ ra, đồng đội phải lay dậy. Nổ gần thì ù tai, không nghe tiếng hô.','Soldiers have survival reflexes: near misses make them flinch, stop and drop. Some rookies freeze until a teammate shakes them. Close blasts leave them deaf to shouted calls.'],
+['Mỗi mối nguy một cách xử lý: tránh bắn tỉa, chờ súng máy thay đạn mới lao lên, chạy khỏi vùng pháo rơi, tản ra khi drone lao xuống, đứng im khi có mìn hoặc pháo sáng, ra khỏi nhà sắp sập.','Each threat gets its own response: dodging snipers, rushing while the machine gun reloads, running clear of artillery, scattering from diving drones, freezing for mines and flares, leaving buildings before they collapse.'],
+['Cứu người là việc của cả tổ: vài người ghìm kẻ đang bắn, một người ra kéo. Nguy hiểm quá thì ném dây kéo vào.','Rescue is a team job: a few soldiers pin the shooter while one drags the wounded. If it is too dangerous, they throw a rope and pull.'],
+['Xe tăng bắn xong lùi vào chỗ khuất nạp đạn rồi mới ló ra. Xe nhẹ không đấu mặt với xe tăng mà tung khói, vòng sang hông. Bị tên lửa ngắm thì phóng khói, bắn trả rồi lùi.','Tanks fire, back into cover to reload, then come out again. Light vehicles no longer face tanks head-on: they smoke and circle to the side. Crews answer a missile with smoke, return fire and a retreat into cover.'],
+['Bộ binh bám xe: chọn đội bộ binh rồi bấm chuột phải vào xe của mình. Từ đó chỉ cần ra lệnh cho xe, xe tự đi vừa sức bộ binh. Có nút tách bộ binh ra.','Infantry can follow vehicles: select a squad and right-click one of your vehicles, then just command the vehicle. It keeps to walking pace, and a button splits them again.'],
+['Lệnh Gọng kìm: trung tuyến ghìm địch, hai cánh vòng ra hai bên, chờ nhau rồi cùng đánh.','Pincer order: the center pins while both wings swing around, wait for each other and attack together.'],
+['Chữ vàng trên đầu đội cho biết vì sao lính vừa đổi ý.','Yellow text above a squad tells you why it just changed its mind.'],
+['Kính nhìn đêm và ảnh nhiệt: nút dưới bản đồ nhỏ hoặc phím J.','Night vision and thermal view: the button under the minimap, or J.']]],
+[['Cải thiện','Improvements'],[
+['Vào doanh trại và vào trận không còn làm trình duyệt báo treo. Hình quân được giữ lại trên máy cho lần sau.','Entering camp and entering battle no longer make the browser report a frozen page. Unit pictures are kept on your device for next time.'],
+['Đội đứng yên không lý do thì tự tìm đường khác, lùi ra vòng lại, hoặc đi tới chỗ gần nhất tới được.','A squad that stands still for no reason now finds another route, backs out and goes around, or heads for the nearest spot it can reach.'],
+['Tuyết bám trên xe, vệt xích lộ đất nâu, tuyết tan quanh xe cháy. Mảnh cháy văng ra, sóng nổ thổi bạt khói, hàng rào đổ, bụi bốc quanh xe tăng khi bắn.','Snow settles on vehicles, tracks expose brown earth and snow melts around burning wrecks. Burning debris flies, blasts push smoke away and knock fences down, and dust kicks up around firing tanks.'],
+['Tháp pháo văng ra thành chỗ nấp. Lính cũ ló ra nhanh rồi thụp ngay, lính mới núp lâu và hay bắn mù.','Blown-off turrets become cover. Veterans peek and duck fast, while rookies hide longer and blind-fire more.']]]]},
 {v:54,t:['Trí khôn chiến trường','Battlefield Minds'],g:[
 [['Mới','New'],[
 ['Đội trưởng biết cân nhắc: gặp địch thì so bốn cách (xung phong, đánh vòng, ghìm và gọi đồng đội, lui lại), chọn một và báo lý do. Các đội tự hẹn nhau: đội này bắn che, đội kia mới xông lên.','Squad leaders weigh four options on contact (charge, flank, pin and call for help, fall back), pick one and tell you why. Squads team up: one fires cover, then the other moves.'],
@@ -17,7 +32,7 @@
 ['Chống tăng chờ xe quay sườn mới bắn, bắn tỉa nhắm đội trưởng trước, súng máy dời chỗ trước khi pháo tới. Lính nhặt súng máy của đồng đội đã ngã và băng bó cho nhau.','Anti-tank teams wait for a side shot, snipers go for leaders first, machine guns move before artillery lands. Soldiers pick up a fallen gunner’s weapon and bandage each other.']]]]},
 {v:53,t:['Tổng tư lệnh','Supreme Commander'],g:[
 [['Mới','New'],[
-['Ra lệnh một lần cho cả quân: bấm là chạy, hoặc kéo nút lệnh ra chiến trường để chỉ hướng. Quân tự chia thành cánh trái, trung quân, cánh phải, hỏa lực và dự bị, mỗi cánh nhận phần việc của mình.','One order for the whole army: click to run it, or drag the order button onto the field to set the direction. The army splits into left wing, center, right wing, fire support and reserve, each with its own job.'],
+['Ra lệnh một lần cho cả quân: bấm là chạy, hoặc kéo nút lệnh ra chiến trường để chỉ hướng. Quân tự chia thành cánh trái, trung tuyến, cánh phải, hỏa lực và dự bị, mỗi cánh nhận phần việc của mình.','One order for the whole army: click to run it, or drag the order button onto the field to set the direction. The army splits into left wing, center, right wing, fire support and reserve, each with its own job.'],
 ['Lệnh riêng của từng đội nay bổ sung cho lệnh toàn quân. Nút "Tất cả theo lệnh tôi" đưa mọi đội về lệnh chung.','Squad orders now add to the army order instead of breaking it. "Everyone on my order" brings every squad back to the shared order.'],
 ['Bản đồ tác chiến (phím M): chỉ có các cánh quân, mũi tên và tuyến địch, chỉ huy được cả trận từ đây.','Tactical map (M key): only wings, arrows and the enemy line. You can command the whole battle from it.'],
 ['Cấp dưới báo về và xin quyết định. Không trả lời thì họ tự quyết theo lệnh toàn quân. Cuối trận có tổng kết số lệnh.','Officers report in and ask for decisions. With no answer, they decide by the army order. A count of orders appears at the end of the battle.'],
