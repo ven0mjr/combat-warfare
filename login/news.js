@@ -1,5 +1,14 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:56,t:['Sa bàn','The War Table'],g:[
+[['Mới','New'],[
+['Chiến trường trở lại thành một tấm sa bàn: rìa bản đồ là rìa sa bàn, ngoài ra chỉ còn bóng tối. Mưa, tuyết, sương chỉ có bên trong.','The battlefield is a war table again: the edge of the board is the edge of the map, with only darkness beyond. Rain, snow and fog stay inside.'],
+['12 bản đồ mới: Kênh Halvern, Bến chài Santel, Nhà ga Brennick, Sân bay Orvik, Thị trấn Orlen, Ốc đảo Hazmir, Trại Mahabi, Kho dầu Qasil, Đồng lúa Nandari, Rừng thông Tsirin, Bán đảo Seira, Khu công nghiệp Dorak.','12 new maps: Halvern Canal, Santel Fishing Harbor, Brennick Station, Orvik Airfield, Orlen Town, Hazmir Oasis, Mahabi Camp, Qasil Oil Terminal, Nandari Rice Fields, Tsirin Pinewoods, Seira Peninsula, Dorak Industrial Park.'],
+['Tàu chạy ngoài khơi và trên kênh, đường ray cắt ngang chiến trường, cầu nâng, hải đăng, giếng mỏ, nhà vòm máy bay.','Ships pass offshore and along the canal, railways cross the battlefield, and you will find a lift bridge, a lighthouse, a mine headframe and aircraft hangars.']]],
+[['Cải thiện','Improvements'],[
+['8 bản đồ cũ được quy hoạch lại: làng có vườn sau nhà, đường nối liền nhau, không còn nhà hay sân đè lên đường. Cảng băng Skarn, Đồn biên Sorrano, Rừng Yaruma, Vịnh Ulvsund, Hành lang Zarnow, Bến sông Dravna, Đồng mỏ Karsk, Cao nguyên Tellun.','8 older maps replanned: villages have back gardens, roads connect, and no house or yard sits on a road. Skarn Ice Port, Sorrano Border Post, Yaruma Jungle, Ulvsund Bay, Zarnow Corridor, Dravna Riverside, Karsk Coalfields, Tellun Heights.'],
+['Lính không còn kẹt ở thành cầu: trèo qua hẳn hoi, hoặc đi vòng ra đầu cầu. Xe chỉ lên xuống cầu ở hai đầu.','Soldiers no longer get stuck on bridge railings: they climb over properly or walk around to the end. Vehicles only enter and leave a bridge at its ends.'],
+['Sông nào cũng có ít nhất hai lối qua: thêm cầu, chỗ lội, hoặc đường vòng trên bờ.','Every river now has at least two ways across: another bridge, a ford, or a land route around.']]]]},
 {v:55,t:['Bản năng sống còn','Survival Instinct'],g:[
 [['Mới','New'],[
 ['Lính có phản xạ sinh tồn: đạn sượt qua thì rụt cổ, khựng lại, nằm xuống. Lính mới có người đứng đờ ra, đồng đội phải lay dậy. Nổ gần thì ù tai, không nghe tiếng hô.','Soldiers have survival reflexes: near misses make them flinch, stop and drop. Some rookies freeze until a teammate shakes them. Close blasts leave them deaf to shouted calls.'],
