@@ -1,5 +1,20 @@
 // lịch sử cập nhật, dùng chung cho màn đăng nhập và trong game. Bản mới nhất đứng đầu.
 (()=>{const N=[
+{v:54,t:['Trí khôn chiến trường','Battlefield Minds'],g:[
+[['Mới','New'],[
+['Đội trưởng biết cân nhắc: gặp địch thì so bốn cách (xung phong, đánh vòng, ghìm và gọi đồng đội, lui lại), chọn một và báo lý do. Các đội tự hẹn nhau: đội này bắn che, đội kia mới xông lên.','Squad leaders weigh four options on contact (charge, flank, pin and call for help, fall back), pick one and tell you why. Squads team up: one fires cover, then the other moves.'],
+['Tin thấy địch phải báo về bằng bộ đàm, mất vài giây. Mất đội trưởng hoặc bị gây nhiễu thì chậm hơn. Nhìn từ xa có thể nhầm loại và số quân.','Sightings travel by radio and take a few seconds, longer if the leader is down or the squad is jammed. From far away, type and numbers can be wrong.'],
+['Lệnh liều thì đội trưởng hỏi lại: xin khói, xin pháo, đi vòng hay cứ đi. Bật "Chấp hành bằng mọi giá" thì họ đi ngay.','Leaders question reckless orders: smoke first, artillery first, go around, or go anyway. With "Obey at all costs" on, they just go.'],
+['Tướng địch có cá tính riêng: nghi binh, dồn một mũi, giả thua để phục kích, hoặc đánh chắc. Bạn cũng nghi binh được bằng một cánh quân, trong Bản đồ tác chiến.','Enemy generals have personalities: feints, one big thrust, a fake retreat into an ambush, or steady play. You can feint too, with any wing, from the Tactical map.'],
+['Đội đánh lâu thì mệt: đi chậm, bắn kém hơn. Đội còn sức sẽ lên thay. Quân nhớ chỗ gây thiệt hại nặng ở round trước để tránh, tung khói hoặc nã trước.','Squads tire in long fights, moving slower and shooting worse, and fresh squads relieve them. Troops remember where they were hit hard last round and avoid, smoke or shell it first.'],
+['Cuối round xem lại những quyết định đổi cục diện nhất trên bản đồ.','After each round, replay the decisions that changed it most on a map.']]],
+[['Cải thiện','Improvements'],[
+['Lệnh đánh một mục tiêu: xe tăng và mọi đội tự đi tới chỗ bắn được thay vì đứng yên. Bộ binh không còn đuổi theo trực thăng khi địch dưới đất vẫn còn.','Orders to attack a target: tanks and all squads now drive to a firing position instead of standing still. Infantry no longer chases helicopters while ground enemies remain.'],
+['Chi viện cân lại: mỗi loại mạnh ở một việc. Chỉ chuột vào để xem nên gọi khi nào. Biệt kích dù còn 5 người và không còn quá khỏe.','Support calls rebalanced so each one has its own job. Hover to see when to call it. The commando drop is now 5 soldiers and no longer overpowered.'],
+['Kết thúc round hiện rõ thắng hay thua. Câu hỏi của cấp dưới gọn hơn và nằm cao hơn.','The end of a round now clearly shows who won. Questions from your officers are smaller and sit higher.'],
+['Mua nhanh tính theo điều bạn đã biết: quân địch đã lộ, địa hình, thời tiết.','Quick buy now uses what you know: revealed enemy units, terrain and weather.'],
+['Tù binh được hỏi ngay tại chỗ. Bỏ giới hạn đạn.','Prisoners are questioned on the spot. The ammo limit is gone.'],
+['Chống tăng chờ xe quay sườn mới bắn, bắn tỉa nhắm đội trưởng trước, súng máy dời chỗ trước khi pháo tới. Lính nhặt súng máy của đồng đội đã ngã và băng bó cho nhau.','Anti-tank teams wait for a side shot, snipers go for leaders first, machine guns move before artillery lands. Soldiers pick up a fallen gunner’s weapon and bandage each other.']]]]},
 {v:53,t:['Tổng tư lệnh','Supreme Commander'],g:[
 [['Mới','New'],[
 ['Ra lệnh một lần cho cả quân: bấm là chạy, hoặc kéo nút lệnh ra chiến trường để chỉ hướng. Quân tự chia thành cánh trái, trung quân, cánh phải, hỏa lực và dự bị, mỗi cánh nhận phần việc của mình.','One order for the whole army: click to run it, or drag the order button onto the field to set the direction. The army splits into left wing, center, right wing, fire support and reserve, each with its own job.'],
